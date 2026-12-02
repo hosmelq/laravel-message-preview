@@ -24,9 +24,9 @@
             "email": "hosmelq@gmail.com"
         }
     ],
-    "homepage": "https://hosmelq.com/docs/laravel-message-preview",
+    "homepage": "https://hosmelq.com/docs/laravel-message-preview/v1/introduction/",
     "support": {
-        "docs": "https://hosmelq.com/docs/laravel-message-preview"
+        "docs": "https://hosmelq.com/docs/laravel-message-preview/v1/introduction/"
     },
     "require": {
         "php": "^8.4",
