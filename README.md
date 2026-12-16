@@ -9,7 +9,7 @@ composer require hosmelq/laravel-message-preview
 php artisan message-preview:install
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/laravel-message-preview/v1/introduction/).
+Read the [full documentation](https://hosmelq.com/docs/laravel-message-preview/v2/introduction/).
 
 ## Development
 
